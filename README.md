@@ -37,3 +37,8 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/Dramorm/roblox-luau-C
 ## License
 
 Licensed under the Apache License, Version 2.0. See `LICENSE` for details.
+
+
+yes this script was made by AI
+if you have any issues then dm im or smth
+otherwise dont expect regular updates
